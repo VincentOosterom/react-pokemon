@@ -1,1 +1,48 @@
-/*Schrijf hier jouw eigen CSS!*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.app-header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem 0;
+}
+
+.app-header h1{
+    font-size: 4rem;
+    color: black;
+}
+
+.app-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+}
+
+.button-select button{
+    border: none;
+    padding: 1rem;
+    color: white;
+    border-radius: 2rem;
+    background-color: #58b1ea;
+}
+
+.button-select button:hover{
+    background-color: #58b1ea;
+    cursor: pointer;
+    color: black;
+}
+
+.button-select button:disabled{
+    cursor: not-allowed;
+    filter: blur(2px);
+}
+
+.button-select{
+    display: flex;
+    gap: 1rem;
+}
